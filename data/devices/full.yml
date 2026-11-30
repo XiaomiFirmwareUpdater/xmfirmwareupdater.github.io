@@ -58489,6 +58489,16 @@
     android: '16.0'
     miui: OS3.0.307.0.WDTEUXM
 - branch: stable
+  date: '2026-11-30'
+  downloads:
+    github: https://github.com/XiaomiFirmwareUpdaterReleases/firmware_xiaomi_lhasa/releases/download/stable-30.11.2026/fw_lhasa_lhasa-ota_full-OS4.0.31.0.XPNCNXM-user-17.0-7c87570d39.zip
+    osdn: https://osdn.net/projects/xiaomifirmwareupdater/storage/Stable/OS4/lhasa/fw_lhasa_lhasa-ota_full-OS4.0.31.0.XPNCNXM-user-17.0-7c87570d39.zip
+  filename: fw_lhasa_lhasa-ota_full-OS4.0.31.0.XPNCNXM-user-17.0-7c87570d39.zip
+  region: China
+  versions:
+    android: '17.0'
+    miui: OS4.0.31.0.XPNCNXM
+- branch: stable
   date: '2026-09-25'
   downloads:
     github: https://github.com/XiaomiFirmwareUpdaterReleases/firmware_xiaomi_lhasa/releases/download/stable-25.09.2026/fw_lhasa_lhasa-ota_full-OS4.0.18.0.XPNCNXM-user-17.0-9b1def07cc.zip

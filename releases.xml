@@ -4,8 +4,13 @@
         <description>Latest firmware releases</description>
         <link>https://xmfirmwareupdater.com</link>
         <ns0:link href="https://xmfirmwareupdater.com/releases.xml" rel="self" type="application/rss+xml" />
-        <lastBuildDate>Sun, 29 Nov 2026 18:30:50 </lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 06:37:06 </lastBuildDate>
         <language>en-us</language>
+        <item>
+            <title>Xiaomi 18 Fold (lhasa) - OS4.0.31.0.XPNCNXM</title>
+            <link>https://xmfirmwareupdater.com/firmware/lhasa/</link>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 </pubDate>
+        </item>
         <item>
             <title>Redmi 17/POCO C95 Pro (leedsa) - OS4.0.5.0.XDTMIXM</title>
             <link>https://xmfirmwareupdater.com/firmware/leedsa/</link>
@@ -710,11 +715,6 @@
             <title>Redmi 13/POCO M6 (moon) - OS3.0.304.0.WNTEUXM</title>
             <link>https://xmfirmwareupdater.com/firmware/moon/</link>
             <pubDate>Fri, 23 Oct 2026 00:00:00 </pubDate>
-        </item>
-        <item>
-            <title>Xiaomi 18 Fold (lhasa) - OS4.0.26.0.XPNCNXM</title>
-            <link>https://xmfirmwareupdater.com/firmware/lhasa/</link>
-            <pubDate>Thu, 22 Oct 2026 00:00:00 </pubDate>
         </item>
         <item>
             <title>Redmi A5/A7/POCO C71/C81x (serenity) - A15.0.21.0.VGWINXM</title>

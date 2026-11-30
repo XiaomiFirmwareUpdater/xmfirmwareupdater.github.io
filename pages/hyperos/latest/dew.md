@@ -54,6 +54,7 @@ permalink: /hyperos/dew/
                 <tbody>
                 <tr><td>Redmi 15C / POCO C85 EEA</td><td>Stable</td><td>Fastboot</td><td>OS3.0.302.0.WBNEUXM</td><td>16.0</td><td>7.5 GB</td><td>2026-09-21</td><td><a href="/hyperos/dew/stable/OS3.0.302.0.WBNEUXM/">Download</a></td></tr>
 <tr><td>Redmi 15C / POCO C85 EEA</td><td>Stable</td><td>Recovery</td><td>OS3.0.302.0.WBNEUXM</td><td>16.0</td><td>5.0 GB</td><td>2026-10-08</td><td><a href="/hyperos/dew/stable/OS3.0.302.0.WBNEUXM/">Download</a></td></tr>
+<tr><td>Redmi 15C / POCO C85 EEA</td><td>Stable Beta</td><td>Recovery</td><td>OS3.0.304.0.WBNEUXM</td><td>16.0</td><td>5.0 GB</td><td>2026-11-25</td><td><a href="/hyperos/dew/stable beta/OS3.0.304.0.WBNEUXM/">Download</a></td></tr>
 <tr><td>Redmi 15C / POCO C85 Global</td><td>Stable</td><td>Fastboot</td><td>OS3.0.307.0.WBNMIXM</td><td>16.0</td><td>8.1 GB</td><td>2026-09-15</td><td><a href="/hyperos/dew/stable/OS3.0.307.0.WBNMIXM/">Download</a></td></tr>
 <tr><td>Redmi 15C / POCO C85 Global</td><td>Stable</td><td>Recovery</td><td>OS3.0.307.0.WBNMIXM</td><td>16.0</td><td>4.9 GB</td><td>2026-09-21</td><td><a href="/hyperos/dew/stable/OS3.0.307.0.WBNMIXM/">Download</a></td></tr>
 <tr><td>Redmi 15C / POCO C85 Global</td><td>Stable Beta</td><td>Recovery</td><td>OS4.0.8.0.XBNMIXM</td><td>17.0</td><td>5.5 GB</td><td>2026-11-20</td><td><a href="/hyperos/dew/stable beta/OS4.0.8.0.XBNMIXM/">Download</a></td></tr>

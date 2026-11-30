@@ -69,9 +69,9 @@ permalink: /hyperos/aurora/
 <tr><td>Xiaomi 14 Ultra Turkey</td><td>Stable</td><td>Fastboot</td><td>OS3.0.303.0.WNATRXM</td><td>16.0</td><td>8.8 GB</td><td>2026-08-26</td><td><a href="/hyperos/aurora/stable/OS3.0.303.0.WNATRXM/">Download</a></td></tr>
 <tr><td>Xiaomi 14 Ultra Turkey</td><td>Stable</td><td>Recovery</td><td>OS3.0.303.0.WNATRXM</td><td>16.0</td><td>7.2 GB</td><td>2026-09-17</td><td><a href="/hyperos/aurora/stable/OS3.0.303.0.WNATRXM/">Download</a></td></tr>
 <tr><td>Xiaomi 14 Ultra Turkey</td><td>Stable Beta</td><td>Recovery</td><td>OS3.0.305.0.WNATRXM</td><td>16.0</td><td>7.2 GB</td><td>2026-11-18</td><td><a href="/hyperos/aurora/stable beta/OS3.0.305.0.WNATRXM/">Download</a></td></tr>
-<tr><td>Xiaomi 14 Ultra Taiwan</td><td>Stable</td><td>Fastboot</td><td>OS3.0.303.0.WNATWXM</td><td>16.0</td><td>8.2 GB</td><td>2026-08-26</td><td><a href="/hyperos/aurora/stable/OS3.0.303.0.WNATWXM/">Download</a></td></tr>
-<tr><td>Xiaomi 14 Ultra Taiwan</td><td>Stable</td><td>Recovery</td><td>OS3.0.303.0.WNATWXM</td><td>16.0</td><td>7.1 GB</td><td>2026-09-17</td><td><a href="/hyperos/aurora/stable/OS3.0.303.0.WNATWXM/">Download</a></td></tr>
-<tr><td>Xiaomi 14 Ultra Taiwan</td><td>Stable Beta</td><td>Recovery</td><td>OS3.0.305.0.WNATWXM</td><td>16.0</td><td>7.1 GB</td><td>2026-11-18</td><td><a href="/hyperos/aurora/stable beta/OS3.0.305.0.WNATWXM/">Download</a></td></tr>
+<tr><td>Xiaomi 14 Ultra Taiwan</td><td>Stable</td><td>Fastboot</td><td>OS3.0.305.0.WNATWXM</td><td>16.0</td><td>8.2 GB</td><td>2026-11-04</td><td><a href="/hyperos/aurora/stable/OS3.0.305.0.WNATWXM/">Download</a></td></tr>
+<tr><td>Xiaomi 14 Ultra Taiwan</td><td>Stable</td><td>Recovery</td><td>OS3.0.305.0.WNATWXM</td><td>16.0</td><td>7.1 GB</td><td>2026-11-18</td><td><a href="/hyperos/aurora/stable/OS3.0.305.0.WNATWXM/">Download</a></td></tr>
+<tr><td>Xiaomi 14 Ultra Taiwan</td><td>Stable Beta</td><td>Recovery</td><td>OS1.0.4.0.UNATWXM</td><td>14.0</td><td>6.4 GB</td><td>2024-05-13</td><td><a href="/hyperos/aurora/stable beta/OS1.0.4.0.UNATWXM/">Download</a></td></tr>
 
                 </tbody>
                 <script>loadMiuiDownloads()</script>
