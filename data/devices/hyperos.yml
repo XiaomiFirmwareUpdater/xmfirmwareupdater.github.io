@@ -28074,6 +28074,12 @@
   version: OS2.0.211.0.VMKCNXM
 - android: '16.0'
   codename: somalia
+  date: '2026-11-30'
+  download: https://bigota.d.miui.com/OS3.0.16.0.WBWINXM/fw_somalia_somalia_in_global-ota_full-OS3.0.16.0.WBWINXM-user-16.0-854a8cb718.zip
+  name: Redmi 17 5G/R70 5G/R70m 5G/Redmi A7 Pro 5G/Redmi 15A/POCO C85x 5G
+  version: OS3.0.16.0.WBWINXM
+- android: '16.0'
+  codename: somalia
   date: '2026-06-30'
   download: https://bigota.d.miui.com/OS3.0.11.0.WBWINXM/fw_somalia_somalia_in_global-ota_full-OS3.0.11.0.WBWINXM-user-16.0-3ef30a3675.zip
   name: Redmi 17 5G/R70 5G/R70m 5G/Redmi A7 Pro 5G/Redmi 15A/POCO C85x 5G
@@ -28504,6 +28510,12 @@
   download: https://bigota.d.miui.com/OS1.0.3.0.TGKMIXM/fw_spesn_miui_SPESNGlobal_OS1.0.3.0.TGKMIXM_21b3b58697_13.0.zip
   name: Redmi Note 11 NFC
   version: OS1.0.3.0.TGKMIXM
+- android: '17.0'
+  codename: spinel
+  date: '2026-11-30'
+  download: https://bigota.d.miui.com/OS4.0.8.0.XPGMIXM/fw_spinel_spinel_global-ota_full-OS4.0.8.0.XPGMIXM-user-17.0-d019887261.zip
+  name: Redmi Note 15 4G
+  version: OS4.0.8.0.XPGMIXM
 - android: '16.0'
   codename: spinel
   date: '2026-04-30'

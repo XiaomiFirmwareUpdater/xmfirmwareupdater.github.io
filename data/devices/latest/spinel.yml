@@ -1,13 +1,13 @@
 - branch: stable
-  date: '2026-10-10'
+  date: '2026-11-30'
   downloads:
-    github: https://github.com/XiaomiFirmwareUpdaterReleases/firmware_xiaomi_spinel/releases/download/stable-10.10.2026/fw_spinel_spinel_global-ota_full-OS3.0.303.0.WPGMIXM-user-16.0-f32199b08d.zip
-    osdn: https://osdn.net/projects/xiaomifirmwareupdater/storage/Stable/OS3/spinel/fw_spinel_spinel_global-ota_full-OS3.0.303.0.WPGMIXM-user-16.0-f32199b08d.zip
-  filename: fw_spinel_spinel_global-ota_full-OS3.0.303.0.WPGMIXM-user-16.0-f32199b08d.zip
+    github: https://github.com/XiaomiFirmwareUpdaterReleases/firmware_xiaomi_spinel/releases/download/stable-30.11.2026/fw_spinel_spinel_global-ota_full-OS4.0.8.0.XPGMIXM-user-17.0-d019887261.zip
+    osdn: https://osdn.net/projects/xiaomifirmwareupdater/storage/Stable/OS4/spinel/fw_spinel_spinel_global-ota_full-OS4.0.8.0.XPGMIXM-user-17.0-d019887261.zip
+  filename: fw_spinel_spinel_global-ota_full-OS4.0.8.0.XPGMIXM-user-17.0-d019887261.zip
   region: Global
   versions:
-    android: '16.0'
-    miui: OS3.0.303.0.WPGMIXM
+    android: '17.0'
+    miui: OS4.0.8.0.XPGMIXM
 - branch: stable
   date: '2026-10-16'
   downloads:

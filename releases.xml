@@ -4,11 +4,21 @@
         <description>Latest firmware releases</description>
         <link>https://xmfirmwareupdater.com</link>
         <ns0:link href="https://xmfirmwareupdater.com/releases.xml" rel="self" type="application/rss+xml" />
-        <lastBuildDate>Mon, 30 Nov 2026 06:37:06 </lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 08:30:23 </lastBuildDate>
         <language>en-us</language>
         <item>
             <title>Xiaomi 18 Fold (lhasa) - OS4.0.31.0.XPNCNXM</title>
             <link>https://xmfirmwareupdater.com/firmware/lhasa/</link>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 </pubDate>
+        </item>
+        <item>
+            <title>Redmi 17 5G/R70 5G/R70m 5G/Redmi A7 Pro 5G/Redmi 15A/POCO C85x 5G (somalia) - OS3.0.16.0.WBWINXM</title>
+            <link>https://xmfirmwareupdater.com/firmware/somalia/</link>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 </pubDate>
+        </item>
+        <item>
+            <title>Redmi Note 15 4G (spinel) - OS4.0.8.0.XPGMIXM</title>
+            <link>https://xmfirmwareupdater.com/firmware/spinel/</link>
             <pubDate>Mon, 30 Nov 2026 00:00:00 </pubDate>
         </item>
         <item>
@@ -577,11 +587,6 @@
             <pubDate>Tue, 03 Nov 2026 00:00:00 </pubDate>
         </item>
         <item>
-            <title>Redmi 17 5G/R70 5G/R70m 5G/Redmi A7 Pro 5G/Redmi 15A/POCO C85x 5G (somalia) - OS3.0.15.0.WBWINXM</title>
-            <link>https://xmfirmwareupdater.com/firmware/somalia/</link>
-            <pubDate>Tue, 03 Nov 2026 00:00:00 </pubDate>
-        </item>
-        <item>
             <title>Redmi Note 14 4G (tanzanite) - OS3.0.303.0.WOGEUXM</title>
             <link>https://xmfirmwareupdater.com/firmware/tanzanite/</link>
             <pubDate>Tue, 03 Nov 2026 00:00:00 </pubDate>
@@ -904,11 +909,6 @@
         <item>
             <title>Redmi K70 Ultra/Xiaomi 14T Pro (rothko) - OS3.0.308.0.WNNCNXM</title>
             <link>https://xmfirmwareupdater.com/firmware/rothko/</link>
-            <pubDate>Sat, 10 Oct 2026 00:00:00 </pubDate>
-        </item>
-        <item>
-            <title>Redmi Note 15 4G (spinel) - OS3.0.303.0.WPGMIXM</title>
-            <link>https://xmfirmwareupdater.com/firmware/spinel/</link>
             <pubDate>Sat, 10 Oct 2026 00:00:00 </pubDate>
         </item>
         <item>

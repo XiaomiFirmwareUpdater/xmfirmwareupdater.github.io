@@ -104539,6 +104539,16 @@
     android: '13.0'
     miui: V14.0.11.0.TMKCNXM
 - branch: stable
+  date: '2026-11-30'
+  downloads:
+    github: https://github.com/XiaomiFirmwareUpdaterReleases/firmware_xiaomi_somalia/releases/download/stable-30.11.2026/fw_somalia_somalia_in_global-ota_full-OS3.0.16.0.WBWINXM-user-16.0-854a8cb718.zip
+    osdn: https://osdn.net/projects/xiaomifirmwareupdater/storage/Stable/OS3/somalia/fw_somalia_somalia_in_global-ota_full-OS3.0.16.0.WBWINXM-user-16.0-854a8cb718.zip
+  filename: fw_somalia_somalia_in_global-ota_full-OS3.0.16.0.WBWINXM-user-16.0-854a8cb718.zip
+  region: India
+  versions:
+    android: '16.0'
+    miui: OS3.0.16.0.WBWINXM
+- branch: stable
   date: '2026-06-30'
   downloads:
     github: https://github.com/XiaomiFirmwareUpdaterReleases/firmware_xiaomi_somalia/releases/download/stable-30.06.2026/fw_somalia_somalia_in_global-ota_full-OS3.0.11.0.WBWINXM-user-16.0-3ef30a3675.zip
@@ -105768,6 +105778,16 @@
   versions:
     android: '13.0'
     miui: OS1.0.3.0.TGKMIXM
+- branch: stable
+  date: '2026-11-30'
+  downloads:
+    github: https://github.com/XiaomiFirmwareUpdaterReleases/firmware_xiaomi_spinel/releases/download/stable-30.11.2026/fw_spinel_spinel_global-ota_full-OS4.0.8.0.XPGMIXM-user-17.0-d019887261.zip
+    osdn: https://osdn.net/projects/xiaomifirmwareupdater/storage/Stable/OS4/spinel/fw_spinel_spinel_global-ota_full-OS4.0.8.0.XPGMIXM-user-17.0-d019887261.zip
+  filename: fw_spinel_spinel_global-ota_full-OS4.0.8.0.XPGMIXM-user-17.0-d019887261.zip
+  region: Global
+  versions:
+    android: '17.0'
+    miui: OS4.0.8.0.XPGMIXM
 - branch: stable
   date: '2026-04-30'
   downloads:
