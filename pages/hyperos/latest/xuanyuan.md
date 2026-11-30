@@ -54,7 +54,7 @@ permalink: /hyperos/xuanyuan/
                 <tbody>
                 <tr><td>Xiaomi 15 Ultra China</td><td>Stable</td><td>Fastboot</td><td>OS4.0.4.0.XOACNXM</td><td>17.0</td><td>13.1 GB</td><td>2026-11-12</td><td><a href="/hyperos/xuanyuan/stable/OS4.0.4.0.XOACNXM/">Download</a></td></tr>
 <tr><td>Xiaomi 15 Ultra China</td><td>Stable</td><td>Recovery</td><td>OS4.0.4.0.XOACNXM</td><td>17.0</td><td>10.4 GB</td><td>2026-11-14</td><td><a href="/hyperos/xuanyuan/stable/OS4.0.4.0.XOACNXM/">Download</a></td></tr>
-<tr><td>Xiaomi 15 Ultra EEA</td><td>Stable</td><td>Fastboot</td><td>OS3.0.304.0.WOAEUXM</td><td>16.0</td><td>10.8 GB</td><td>2026-09-07</td><td><a href="/hyperos/xuanyuan/stable/OS3.0.304.0.WOAEUXM/">Download</a></td></tr>
+<tr><td>Xiaomi 15 Ultra EEA</td><td>Stable</td><td>Fastboot</td><td>OS4.0.8.0.XOAEUXM</td><td>17.0</td><td>11.1 GB</td><td>2026-11-19</td><td><a href="/hyperos/xuanyuan/stable/OS4.0.8.0.XOAEUXM/">Download</a></td></tr>
 <tr><td>Xiaomi 15 Ultra EEA</td><td>Stable</td><td>Recovery</td><td>OS3.0.304.0.WOAEUXM</td><td>16.0</td><td>9.2 GB</td><td>2026-09-21</td><td><a href="/hyperos/xuanyuan/stable/OS3.0.304.0.WOAEUXM/">Download</a></td></tr>
 <tr><td>Xiaomi 15 Ultra Global</td><td>Stable</td><td>Fastboot</td><td>OS3.0.303.0.WOAMIXM</td><td>16.0</td><td>12.0 GB</td><td>2026-09-03</td><td><a href="/hyperos/xuanyuan/stable/OS3.0.303.0.WOAMIXM/">Download</a></td></tr>
 <tr><td>Xiaomi 15 Ultra Global</td><td>Stable</td><td>Recovery</td><td>OS3.0.303.0.WOAMIXM</td><td>16.0</td><td>9.1 GB</td><td>2026-09-24</td><td><a href="/hyperos/xuanyuan/stable/OS3.0.303.0.WOAMIXM/">Download</a></td></tr>

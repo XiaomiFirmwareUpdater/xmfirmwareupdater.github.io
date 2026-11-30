@@ -62,6 +62,7 @@ permalink: /hyperos/emerald/
 <tr><td>Redmi Note 13 Pro 4G / POCO M6 Pro Indonesia</td><td>Stable</td><td>Recovery</td><td>OS3.0.303.0.WNFIDXM</td><td>16.0</td><td>5.4 GB</td><td>2026-10-10</td><td><a href="/hyperos/emerald/stable/OS3.0.303.0.WNFIDXM/">Download</a></td></tr>
 <tr><td>Redmi Note 14S EEA</td><td>Stable</td><td>Fastboot</td><td>OS3.0.303.0.WFOEUXM</td><td>16.0</td><td>7.5 GB</td><td>2026-09-23</td><td><a href="/hyperos/emerald/stable/OS3.0.303.0.WFOEUXM/">Download</a></td></tr>
 <tr><td>Redmi Note 14S EEA</td><td>Stable</td><td>Recovery</td><td>OS3.0.303.0.WFOEUXM</td><td>16.0</td><td>5.4 GB</td><td>2026-10-08</td><td><a href="/hyperos/emerald/stable/OS3.0.303.0.WFOEUXM/">Download</a></td></tr>
+<tr><td>Redmi Note 14S EEA</td><td>Stable Beta</td><td>Recovery</td><td>OS3.0.304.0.WFOEUXM</td><td>16.0</td><td>5.4 GB</td><td>2026-11-26</td><td><a href="/hyperos/emerald/stable beta/OS3.0.304.0.WFOEUXM/">Download</a></td></tr>
 <tr><td>Redmi Note 14S Global</td><td>Stable</td><td>Fastboot</td><td>OS3.0.306.0.WFOMIXM</td><td>16.0</td><td>8.7 GB</td><td>2026-09-22</td><td><a href="/hyperos/emerald/stable/OS3.0.306.0.WFOMIXM/">Download</a></td></tr>
 <tr><td>Redmi Note 14S Global</td><td>Stable</td><td>Recovery</td><td>OS3.0.306.0.WFOMIXM</td><td>16.0</td><td>5.4 GB</td><td>2026-10-08</td><td><a href="/hyperos/emerald/stable/OS3.0.306.0.WFOMIXM/">Download</a></td></tr>
 <tr><td>Redmi Note 14S Global</td><td>Stable Beta</td><td>Recovery</td><td>OS3.0.307.0.WFOMIXM</td><td>16.0</td><td>5.4 GB</td><td>2026-11-18</td><td><a href="/hyperos/emerald/stable beta/OS3.0.307.0.WFOMIXM/">Download</a></td></tr>
@@ -72,6 +73,7 @@ permalink: /hyperos/emerald/
 <tr><td>Redmi Note 14S Turkey</td><td>Stable</td><td>Recovery</td><td>OS3.0.2.0.WFOTRXM</td><td>16.0</td><td>5.3 GB</td><td>2026-04-28</td><td><a href="/hyperos/emerald/stable/OS3.0.2.0.WFOTRXM/">Download</a></td></tr>
 <tr><td>Redmi Note 13 Pro 4G / POCO M6 Pro Russia</td><td>Stable</td><td>Fastboot</td><td>OS3.0.303.0.WNFRUXM</td><td>16.0</td><td>8.4 GB</td><td>2026-09-23</td><td><a href="/hyperos/emerald/stable/OS3.0.303.0.WNFRUXM/">Download</a></td></tr>
 <tr><td>Redmi Note 13 Pro 4G / POCO M6 Pro Russia</td><td>Stable</td><td>Recovery</td><td>OS3.0.303.0.WNFRUXM</td><td>16.0</td><td>5.3 GB</td><td>2026-10-12</td><td><a href="/hyperos/emerald/stable/OS3.0.303.0.WNFRUXM/">Download</a></td></tr>
+<tr><td>Redmi Note 13 Pro 4G / POCO M6 Pro Russia</td><td>Stable Beta</td><td>Recovery</td><td>OS3.0.304.0.WNFRUXM</td><td>16.0</td><td>5.3 GB</td><td>2026-11-26</td><td><a href="/hyperos/emerald/stable beta/OS3.0.304.0.WNFRUXM/">Download</a></td></tr>
 <tr><td>Redmi Note 13 Pro 4G / POCO M6 Pro Turkey</td><td>Stable</td><td>Fastboot</td><td>OS3.0.303.0.WNFTRXM</td><td>16.0</td><td>7.4 GB</td><td>2026-09-23</td><td><a href="/hyperos/emerald/stable/OS3.0.303.0.WNFTRXM/">Download</a></td></tr>
 <tr><td>Redmi Note 13 Pro 4G / POCO M6 Pro Turkey</td><td>Stable</td><td>Recovery</td><td>OS3.0.303.0.WNFTRXM</td><td>16.0</td><td>5.4 GB</td><td>2026-10-12</td><td><a href="/hyperos/emerald/stable/OS3.0.303.0.WNFTRXM/">Download</a></td></tr>
 
